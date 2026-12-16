@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DUODOT | Login</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- LOGIN PAGE -->
+
+    <header>
+        <h1>DUODOT</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Welcome Back</h2>
+        <p>Login to your DUODOT account.</p>
+
+        <!-- LOGIN FORM -->
+
+        <form id="loginForm">
+
+            <label for="loginEmail">Email:</label>
+            <input
+                type="email"
+                id="loginEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <br><br>
+
+            <label for="loginPassword">Password:</label>
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Enter password"
+                required
+            >
+
+            <br><br>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p>
+            Don't have an account?
+            <a href="signup.html">Sign Up</a>
+        </p>
+
+    </main>
+
+    <!-- Connect JavaScript -->
+    <script src="js/auth.js"></script>
+
+</body>
+</html>
+

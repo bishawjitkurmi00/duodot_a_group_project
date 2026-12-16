@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>duodot | AI Assistant</title>
+    <link rel="stylesheet" href="CSS/style.css"
+</head>
+<body>
+
+    <header>
+        <h1>duodot AI Assistant</h1>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="create-campaign.html">Create Campaign</a>
+            <a href="campaigns.html">Campaigns</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>How Can We Help Your Business?</h2>
+        <p>Describe your business and advertising goals.</p>
+
+        <form>
+            <div id="chatMessages">
+                    <!-- Chat messages will appear here -->
+            </div>
+
+            <div class="chat-input-area">
+                <input
+                    type="text"
+                    ₹id="userMessage"
+                    placeholder="Describe your advertising requirements..."
+                >
+
+                <button type="button" id="sendMessage">
+                    Send
+                </button>
+        </div>
+  
+        </form>
+
+        <section>
+            <h3>Suggestions</h3>
+            <p>Your advertising suggestions will appear here.</p>
+        </section>
+    </main>
+    <script src="js/assistant.js"></script>
+
+</body>
+</html>

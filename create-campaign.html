@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>duodot | Create Campaign</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    
+</head>
+<body>
+
+    <header>
+        <h1>Create New Campaign</h1>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="assistant.html">AI Assistant</a>
+            <a href="campaigns.html">Campaigns</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Campaign Details</h2>
+
+        <form  id="campaignForm">
+            <label for="campaign">Campaign Name:</label>
+            <input type="text" id="campaignName" placeholder="Enter campaign name">
+            
+            <br><br>
+
+            <label for="platform">Advertising Platform:</label>
+            
+            <select id="campaignPlatform">
+                <option value="Google">Google Ads</option>
+                <option value="Facebook">Facebook</option>
+                <option value="Instagram">Instagram</option>
+            </select>
+
+            <br><br>
+            <br><br>
+
+            <label for="campaignBudget">Campaign Budget:</label>
+            <input type="number" id="campaignBudget" placeholder="Enter budget">
+
+            <label for="goal">Campaign Goal:</label>
+            <select id="goal">
+                <option>Brand Awareness</option>
+                <option>Website Traffic</option>
+                <option>Sales</option>
+                <option>Lead Generation</option>
+            </select>
+
+            <br><br>
+
+            <label for="description">Campaign Description:</label>
+            <textarea id="description" rows="5"
+                placeholder="Describe your campaign"></textarea>
+
+            <br><br>
+
+            <button type="submit">Continue</button>
+        </form>
+    </main>
+    <script src="js/campaign.js"></script>
+
+</body>
+</html>
