@@ -1,0 +1,339 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        rgb(31, 61, 43),
+        rgb(232, 220, 196),
+        rgb(136, 92, 246)
+    );
+    color: #242039;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background-color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+header h1 {
+    color: #5928DC;
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #514D62;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #5928DC;
+}
+
+/* MAIN CONTENT */
+
+main {
+    padding: 60px 7%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #292344;
+}
+
+h3 {
+    margin-bottom: 10px;
+    color: #5928DC;
+}
+
+p {
+    margin-bottom: 15px;
+    color: #686477;
+}
+
+/* BUTTONS */
+
+button,
+main > a {
+    display: inline-block;
+    background-color: #5928DC;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    text-decoration: none;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+button:hover,
+main > a:hover {
+    background-color: #421CB0;
+}
+
+/* FORMS */
+
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 550px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #DDD8EA;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+label {
+    font-weight: 600;
+}
+
+/* SECTIONS AND CARDS */
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
+
+/* ASSISTANT CHAT */
+
+#chatMessages {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    min-height: 250px;
+    margin-bottom: 15px;
+}
+
+.chat-message {
+    padding: 12px 16px;
+    margin: 10px 0;
+    border-radius: 12px;
+    max-width: 80%;
+    overflow-wrap: anywhere;
+}
+
+.chat-message.user {
+    background: #6335D9;
+    color: white;
+    margin-left: auto;
+}
+
+.chat-message.assistant {
+    background: #F0EBFF;
+    color: #211C35;
+    margin-right: auto;
+}
+
+.chat-input-area {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.chat-input-area input {
+    flex: 1;
+}
+
+.chat-input-area button {
+    flex-shrink: 0;
+}
+
+/* CAMPAIGN CARDS */
+
+.campaign-card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 16px;
+    border-radius: 14px;
+    border: 1px solid #E9E5F2;
+}
+
+.campaign-card button {
+    background: #6335D9;
+    color: white;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ANALYTICS CHART */
+
+#analyticsChart {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    gap: 16px;
+    min-height: 220px;
+    padding: 20px;
+}
+
+.chart-bar-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    height: 200px;
+    gap: 8px;
+}
+
+.chart-bar {
+    width: 28px;
+    min-height: 4px;
+    background: #6335D9;
+    border-radius: 8px 8px 0 0;
+}
+
+/* FAQ */
+
+.faq-answer {
+    display: none;
+}
+
+.faq-answer.show {
+    display: block;
+}
+
+/* TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border: 1px solid #E8E4F0;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* DARK MODE */
+
+body.dark-mode {
+    background: #171421;
+    color: #F5F2FF;
+}
+
+body.dark-mode header,
+body.dark-mode section,
+body.dark-mode form,
+body.dark-mode footer,
+body.dark-mode #chatMessages,
+body.dark-mode .campaign-card {
+    background: #252033;
+    color: #F5F2FF;
+}
+
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode header h1 {
+    color: #C5B1FF;
+}
+
+body.dark-mode p,
+body.dark-mode nav a {
+    color: #D1CADD;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+    background: #252033;
+    color: white;
+    border-color: #51476A;
+}
+
+body.dark-mode .faq-answer {
+    color: #D1CADD;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    main {
+        padding: 30px 5%;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    .chat-input-area {
+        flex-wrap: wrap;
+    }
+
+    .chat-input-area input {
+        min-width: 100%;
+    }
+
+    .chat-message {
+        max-width: 90%;
+    }
+
+    #analyticsChart {
+        gap: 8px;
+        overflow-x: auto;
+    }
+}

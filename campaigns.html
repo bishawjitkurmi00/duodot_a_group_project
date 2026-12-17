@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>duodot | Campaigns</title>
+    <link rel="stylesheet" href="CSS/style.css"
+</head>
+<body>
+
+    <header>
+        <h1>Campaign Management</h1>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="create-campaign.html">Create Campaign</a>
+            <a href="analytics.html">Analytics</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Your Campaigns</h2>
+        <input
+            type="text"
+            id="campaignSearch"
+            placeholder="Search campaigns..."
+    >
+
+    <div id="campaignList"></div>
+        
+        <p>View and manage your advertising campaigns.</p>
+
+        <a href="create-campaign.html">Create New Campaign</a>
+
+        <section>
+            <h3>Campaign List</h3>
+
+            <table border="1">
+                <tr>
+                    <th>Campaign Name</th>
+                    <th>Platform</th>
+                    <th>Status</th>
+                    <th>Budget</th>
+                </tr>
+                <tr>
+                    <td>Sample Campaign</td>
+                    <td>Instagram</td>
+                    <td>Demo</td>
+                    <td>₹1,000</td>
+                </tr>
+            </table>
+        </section>
+    </main>
+    <script src="js/campaign.js"></script>
+
+</body>
+</html>
